@@ -40,7 +40,7 @@ export function Sidebar({ collapsed, setCollapsed, pathname: providedPathname, m
       <div className={`mb-5 flex items-center ${collapsed ? "flex-col gap-3" : "justify-between gap-2"}`}>
         {!collapsed && <div className="pl-8 flex min-w-0 flex-col items-center">
           <div className="w-24 shrink-0"><CatIllustration type="logo" /></div>
-          <h1 className="text-2xl font-bold tracking-wide">JSP</h1>
+          <h1 className="text-2xl font-bold tracking-wide">JSFP</h1>
         </div>}
         <button onClick={() => setCollapsed(!collapsed)} title={collapsed ? "Expand sidebar" : "Collapse sidebar"} aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"} className="hidden rounded-lg p-2 text-[#aaa5b8] hover:bg-white/[0.08] lg:block">
           {collapsed ? <PanelLeftOpen size={19} /> : <PanelLeftClose size={19} />}

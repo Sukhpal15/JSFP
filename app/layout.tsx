@@ -4,7 +4,7 @@ import { AppShell } from "./components/layout/AppShell";
 import { SearchProvider } from "./components/layout/SearchContext";
 
 export const metadata: Metadata = {
-  title: "JSP — JavaScript Practice",
+  title: "JSFP",
   description: "Learn JavaScript by practicing one question at a time.",
 };
 
