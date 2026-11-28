@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FileCode2, Settings, PanelLeftClose, PanelLeftOpen, X } from "lucide-react";
 import { navigation, CatIllustration } from "../../utils/static-data";
@@ -52,9 +51,9 @@ export function Sidebar({ collapsed, setCollapsed, pathname: providedPathname, m
         {navigation.map(({ label, icon: Icon }) => {
           const { href, active } = navLink(label);
           return (
-            <Link key={label} href={href} onClick={() => setMobileOpen(false)} title={collapsed ? label : undefined} className={`flex w-full items-center gap-3 rounded-xl px-3 py-3 text-sm transition ${active ? "bg-[#29203b] text-[#d3b9ff]" : "text-[#aaa5b8] hover:bg-white/[0.05] hover:text-white"} ${collapsed ? "justify-center" : ""}`}>
+            <a key={label} href={href} onClick={() => setMobileOpen(false)} title={collapsed ? label : undefined} className={`flex w-full items-center gap-3 rounded-xl px-3 py-3 text-sm transition ${active ? "bg-[#29203b] text-[#d3b9ff]" : "text-[#aaa5b8] hover:bg-white/[0.05] hover:text-white"} ${collapsed ? "justify-center" : ""}`}>
               <Icon size={19} />{!collapsed && <span>{label}</span>}
-            </Link>
+            </a>
           );
         })}
       </nav>
@@ -62,9 +61,9 @@ export function Sidebar({ collapsed, setCollapsed, pathname: providedPathname, m
         {extraNavigation.map(({ label, icon: Icon }) => {
           const { href, active } = navLink(label);
           return (
-            <Link key={label} href={href} onClick={() => setMobileOpen(false)} title={collapsed ? label : undefined} className={`flex w-full items-center gap-3 rounded-xl px-3 py-3 text-sm ${active ? "bg-[#29203b] text-white" : "text-[#aaa5b8] hover:bg-white/[0.05]"} ${collapsed ? "justify-center" : ""}`}>
+            <a key={label} href={href} onClick={() => setMobileOpen(false)} title={collapsed ? label : undefined} className={`flex w-full items-center gap-3 rounded-xl px-3 py-3 text-sm ${active ? "bg-[#29203b] text-white" : "text-[#aaa5b8] hover:bg-white/[0.05]"} ${collapsed ? "justify-center" : ""}`}>
               <Icon size={19} />{!collapsed && <span>{label}</span>}
-            </Link>
+            </a>
           );
         })}
       </div>
